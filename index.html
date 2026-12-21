@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Syauqi© — Junior Media Social Designer</title>
+  <meta name="description" content="Portofolio Syauqi, Junior Media Social Designer.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <header class="nav">
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Buka menu">
+      <span></span><span></span>
+    </button>
+    <nav class="nav__menu" id="nav-menu" aria-label="Utama">
+      <a href="#home" class="is-active" aria-current="true"><i data-lucide="house"></i>Beranda</a>
+      <a href="#about"><i data-lucide="user-round"></i>Tentang</a>
+      <a href="#projects"><i data-lucide="layout-grid"></i>Proyek</a>
+      <a href="#contact"><i data-lucide="mail"></i>Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="hero" id="home">
+      <h1 class="hero__name"><span id="hero-name">SYAUQI©</span></h1>
+      <p class="hero__text hero__text--left">Halo, saya Syauqi, Junior Media Social Designer. Saya mewujudkan ide menjadi desain yang hidup lewat karya dan kolaborasi.</p>
+      <p class="hero__text hero__text--right">Desain yang baik dimulai dari mendengarkan, lalu membuat pesan jadi jelas, menarik, dan mudah diingat.</p>
+      <!-- Foto utama: PNG transparan -->
+      <img class="hero__portrait" src="assets/images/profile.png" alt="Foto Syauqi" width="882" height="1234" fetchpriority="high">
+      <div class="hero__foot">
+        <p>© Syauqi 2026</p>
+        <a href="#about">(Gulir ke bawah)</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <p class="about__label reveal">Tentang</p>
+      <h2 class="about__statement reveal">Junior Media Social Designer yang merancang konten visual berani, mudah dibaca, dan punya karakter.</h2>
+      <ul class="about__list reveal">
+        <li>Desain Media Sosial</li><li>Poster Acara</li><li>Twibbon</li><li>Tipografi</li>
+      </ul>
+    </section>
+
+    <!-- 2. PROJECTS -->
+    <section class="projects" id="projects">
+      <div class="wrap">
+        <h2 class="projects__title reveal">My Project</h2>
+        <div class="projects__intro reveal">
+          <p>Dari poster acara, twibbon, sampai eksplorasi tipografi, saya berusaha memahami kebutuhan lalu menyajikannya dalam visual yang mengena.</p>
+          <!-- Arahkan ke halaman Behance / Dribbble Anda -->
+          <a class="btn btn--outline" href="https://www.behance.net/" target="_blank" rel="noopener noreferrer">Lihat Karya Lainnya <i data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <a href="assets/images/full-1.jpg" class="card__link" target="_blank" rel="noopener">
+              <div class="card__media">
+                <img src="assets/images/project-1.jpg" alt="Desain Anu Cuy" width="900" height="1125" loading="lazy">
+              </div>
+              <h3 class="card__title">Anu Cuy</h3>
+              <p class="card__category">Tipografi • Visual Essay</p>
+              <p class="card__text">Seri One Day One Typography edisi “Quo Vadis”, mengangkat kutipan Mulla Sadra.</p>
+            </a>
+          </article>
+          <article class="card">
+            <a href="assets/images/full-2.jpg" class="card__link" target="_blank" rel="noopener">
+              <div class="card__media">
+                <img src="assets/images/project-2.jpg" alt="Desain LDK" width="900" height="1125" loading="lazy">
+              </div>
+              <h3 class="card__title">LDK</h3>
+              <p class="card__category">Media Sosial • Poster Acara</p>
+              <p class="card__text">Poster Day-1 Latihan Dasar Kepemimpinan BEM STAI Sadra, 30 Oktober 2026.</p>
+            </a>
+          </article>
+          <article class="card">
+            <a href="assets/images/full-3.jpg" class="card__link" target="_blank" rel="noopener">
+              <div class="card__media">
+                <img src="assets/images/project-3.jpg" alt="Desain OPAK" width="900" height="1125" loading="lazy">
+              </div>
+              <h3 class="card__title">OPAK</h3>
+              <p class="card__category">Media Sosial • Twibbon</p>
+              <p class="card__text">Bingkai “I’m Ready for OPAK” untuk Orientasi Pengenalan Akademik-Kampus STAI Sadra 2026.</p>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CALL TO ACTION -->
+    <section class="cta" id="contact">
+      <div class="wrap">
+        <div class="cta__box reveal">
+          <!-- black cut-outs: desktop and mobile geometry -->
+          <svg class="cta__shape cta__shape--wide" viewBox="0 0 850 290" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M120 0H299C170 50 50 130 0 272V108C30 70 70 33 120 0Z"/>
+            <path d="M586 0H708C755 50 805 125 850 195V290H838C790 255 755 200 715 140C675 78 640 32 586 0Z"/>
+          </svg>
+          <svg class="cta__shape cta__shape--narrow" viewBox="0 0 360 440" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M70 0H190C110 20 45 55 0 110V48C20 30 42 14 70 0Z"/>
+            <path d="M360 330V400C335 420 310 432 280 440H160C250 420 315 385 360 330Z"/>
+          </svg>
+          <div class="cta__content">
+            <h2>Ayo Bikin Sesuatu<br>yang Seru!</h2>
+            <div class="cta__actions">
+              <a class="btn btn--dark" href="mailto:hello@example.com?subject=Ajakan%20proyek">Mulai Sekarang</a>
+              <a class="btn btn--soft" href="#about">Pelajari Lebih</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 4. FOOTER -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__cols reveal">
+        <nav class="footer__col" aria-label="Menu">
+          <h3>Menu</h3>
+          <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#projects">Proyek</a></li>
+            <li><a href="#contact">Kontak</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__col" aria-label="Proyek">
+          <h3>Proyek</h3>
+          <ul>
+            <li><a href="assets/images/full-1.jpg">Anu Cuy</a></li>
+            <li><a href="assets/images/full-2.jpg">LDK</a></li>
+            <li><a href="assets/images/full-3.jpg">OPAK</a></li>
+            <li><a href="#projects">Semua Karya</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__col" aria-label="Layanan">
+          <h3>Layanan</h3>
+          <ul>
+            <li><a href="#contact">Desain Feed</a></li>
+            <li><a href="#contact">Poster Acara</a></li>
+            <li><a href="#contact">Twibbon</a></li>
+            <li><a href="#contact">Tipografi</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__col" aria-label="Profil">
+          <h3>Profil</h3>
+          <ul>
+            <li><a href="#about">Junior Media Social Designer</a></li>
+            <li><a href="#about">Keahlian</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__col" aria-label="Kontak">
+          <h3>Kontak</h3>
+          <ul>
+            <li><a href="mailto:hello@example.com">Email</a></li>
+            <li><a href="#contact">Ajak Kolaborasi</a></li>
+            <li><a href="mailto:hello@example.com?subject=Masukan">Kirim Masukan</a></li>
+          </ul>
+        </nav>
+        <div class="footer__col">
+          <h3>Ikuti Saya</h3>
+          <div class="footer__social">
+            <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.22-6.82-5.96 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12a12 12 0 1 0-13.9 11.85v-8.38H7.08V12h3.04V9.36c0-3 1.79-4.67 4.53-4.67 1.31 0 2.69.24 2.69.24v2.95h-1.52c-1.49 0-1.96.93-1.96 1.87V12h3.33l-.53 3.47h-2.8v8.38A12 12 0 0 0 24 12z"/></svg></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04s-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56zM22.22 0H1.77C.8 0 0 .77 0 1.73v20.54C0 23.23.8 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/></g><circle cx="17.6" cy="6.4" r="1.4" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>Junior Media Social Designer. Mewujudkan ide lewat desain dan kolaborasi.</p>
+        <p>Hak Cipta © Syauqi 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
